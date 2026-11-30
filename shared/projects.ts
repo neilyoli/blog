@@ -21,14 +21,14 @@ export interface ProjectItem {
 export const selectedProjects: ProjectItem[] = [
   {
     name: 'AgentKit',
-    subtitle: 'My Long-term Exploration of Agent Engineering',
+    subtitle: 'Agent Engineering in Java',
     featured: true,
     status: '持续探索 · 私有项目',
-    desc: '一个面向 Java 生态的 Agent 工程项目，围绕 Agent 执行、会话与任务管理、工具和 Skill 扩展，以及运行时治理持续演进。',
+    desc: '面向 Java 生态的 Agent 工程项目，主要关注 Agent 执行、会话与任务状态、Tools 和 Skills 扩展，以及运行过程中的管理。',
     details: [
-      '从最初研究 ReAct Agent，到后来关注 Harness、Agent Runtime 和多智能体协作，我一直在尝试构建一套适合 Java 生态的 Agent 工程体系。',
-      'MagicListing 和 Meeting Agent 中积累的实践经验，也会成为 AgentKit 的一部分输入。不是简单搬运业务代码，而是把经过验证、具有通用价值的设计和能力抽象出来，逐步沉淀到工程底座中。',
-      '这是一个长期项目，很多设计还会在实践中继续验证和调整。',
+      '最初是从 ReAct Agent 开始，想弄清楚 Agent 在 Java 项目里应该怎么运行。后来转向 AgentScope Harness，开始关注 Agent Runtime、任务生命周期和工具扩展。',
+      '现在我更在意的是：执行过程能不能看清楚，任务状态能不能管住，工具能不能按权限使用。这些基础能力做好之后，再考虑多个 Agent 怎么配合。',
+      '我的想法一直是：先让一个 Agent 可靠，再让多个 Agent 高效。项目还在继续做，有些设计已经用在项目里，有些还需要边做边验证。',
     ],
     focusAreas: [
       {
@@ -59,7 +59,7 @@ export const selectedProjects: ProjectItem[] = [
     name: 'MagicListing',
     subtitle: 'AI-powered Listing Creation',
     status: '持续迭代 · 私有项目',
-    desc: '面向跨境电商运营的 AI Listing 创作产品，围绕平台规则、品牌风格、内容生成与质量校验持续迭代。实践经验也会反过来影响 AgentKit 的设计。',
+    desc: '面向跨境电商运营的 Listing 创作产品。根据产品资料、平台规则和品牌风格生成 Listing 内容，再通过质量校验检查结果是否符合要求。',
     icon: 'i-carbon-shopping-bag',
     tech: [
       'i-logos-java',
@@ -72,7 +72,7 @@ export const selectedProjects: ProjectItem[] = [
     name: 'Meeting Agent',
     subtitle: 'From Meeting Notes to Follow-ups',
     status: '持续迭代 · 公开插件',
-    desc: '围绕企业会议纪要和任务跟进展开，识别行动项、同步负责人和截止日期，并支持任务确认、进展更新与跨会议追踪。实践中积累的通用经验也会逐步沉淀到 AgentKit。',
+    desc: '从企业会议纪要中找出需要落实的事项，整理负责人、截止日期和验收标准，再同步到任务看板。后续可以确认负责人、更新进度，也能在新会议中检查之前的任务有没有被继续跟进。',
     icon: 'i-carbon-calendar-check',
     link: 'https://github.com/neilyoli/agenteam/tree/main/agenteam-server/agenteam-plugin-meeting',
     repo: 'neilyoli/agenteam',

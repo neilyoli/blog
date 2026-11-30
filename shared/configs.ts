@@ -1,6 +1,6 @@
 export const hostname = 'https://blog.tomeet.cn'
-export const title = 'Neilyo | AI FDE · Full-stack Engineer'
-export const description = 'Neilyo 的个人空间，记录 Agent 工程、AI 应用、全栈开发实践，以及项目与生活中的一些片段。'
+export const title = 'Neilyo | AI+数字化实践'
+export const description = 'Neilyo 的个人网站，关注企业数字化、AI 应用与 Agent 工程，展示从业务需求分析、软件开发到 AI 工具落地的项目实践。'
 export const author = 'Neilyo'
 
 export const themeLight = '#ffffff'

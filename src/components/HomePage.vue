@@ -46,21 +46,21 @@ const currentTopics = [
       <div class="home-hero-copy">
         <div class="home-eyebrow">
           <span class="home-eyebrow-dot" />
-          <span>AI FDE</span>
+          <span>企业数字化</span>
           <span class="home-eyebrow-divider">/</span>
-          <span>FULL-STACK ENGINEER</span>
+          <span>AI 应用与工程实践</span>
         </div>
 
         <h1 id="home-title" class="home-title">
-          Hi, I'm<br>
-          <span>Neilyo</span><i>.</i>
+          AI+数字化，<br>
+          <span>改变未来</span>
         </h1>
 
         <p class="home-intro">
-          平时写 Java，也做前端和 AI 应用。最近主要在研究 Agent 工程，也在持续做一些和 AI 有关的产品。
+          从业务现场出发，梳理流程中的问题，再用软件与 AI 把解决方案做成真正能用的工具。
         </p>
         <p class="home-intro home-intro-secondary">
-          这里记录我正在做的项目、技术实践，以及生活里一些有意思的片段。
+          关注企业数字化、AI 应用与 Agent 工程，记录项目从需求分析到实际落地的过程。
         </p>
 
         <div class="home-tech-line" aria-label="Technology interests">
@@ -118,18 +118,17 @@ const currentTopics = [
       </div>
 
       <div class="home-about-copy">
-        <p>我叫 Neilyo，是一名软件工程师。</p>
-        <p>Java 是日常开发中的主要技术栈，前端也会自己动手。从后端服务到 Web 应用，从业务系统到 AI 产品，平时接触的东西还挺杂。</p>
-        <p>最近投入比较多的是 AI 应用和 Agent 工程。大模型、Agent Runtime、MCP、工具调用，以及 AI Coding，都是我正在持续研究的方向。</p>
+        <p>我是一名软件工程师，主要从事 Java 后端开发，也负责前端与产品实现。工作中接触过业务系统、跨境电商工具和 AI 应用。</p>
+        <p>比起单独讨论某项技术，我更关心它放进业务之后会遇到什么：数据能否接上，流程是否顺畅，异常能不能处理，结果又该如何验证。</p>
+        <p>目前主要关注 AI 应用和 Agent 工程，研究模型、工具与业务系统如何协作，以及 Agent 怎样在明确的权限和流程下完成任务。</p>
 
         <blockquote class="home-belief">
           <span class="home-belief-mark">“</span>
-          <p>AI 写代码越来越快，但好的规范会让项目走得更远。</p>
+          <p>先把业务问题弄清楚，再决定用什么技术。</p>
         </blockquote>
 
-        <p>这也是我最近在自己的项目中反复实践的一件事。架构设计、代码规范、能力复用和文档沉淀，看起来不像直接交付功能，却会影响一个项目能不能持续迭代。我希望在利用 AI 提高开发效率的同时，也把这些基础工作做好。</p>
-        <p>工作之外，喜欢骑行、打羽毛球和听音乐。生活里还有不少值得花时间的事情。</p>
-        <p>这里是我的个人空间，项目、想法和生活记录都会慢慢放进来。</p>
+        <p>做项目时，我会同时关注需求、交付和后续维护：过程要清楚，结果要能验收，代码和文档也要方便团队接手。业务在变化，方案就需要根据实际使用情况调整。</p>
+        <p>工作之外，喜欢骑行、打羽毛球和听音乐。</p>
       </div>
 
       <aside class="home-about-aside">
@@ -146,7 +145,7 @@ const currentTopics = [
         </div>
         <div class="home-aside-footnote">
           <span class="home-section-kicker">A SMALL REMINDER</span>
-          <p>先看看项目里已经有什么，再决定要不要重新造轮子。</p>
+          <p>先了解现有系统，再决定如何改造。</p>
         </div>
       </aside>
     </section>
@@ -180,9 +179,9 @@ const currentTopics = [
       <div class="home-connect-copy">
         <span class="home-section-kicker">04 / KEEP IN TOUCH</span>
         <h2 id="connect-title">Find Me<br>Elsewhere<span>.</span></h2>
-        <p>如果你也对 AI、Agent 工程、开源项目或者软件开发感兴趣，欢迎交流。</p>
+        <p>如果你正在梳理业务流程、开发内部工具，或计划把 AI 引入现有工作，可以从一个具体问题开始交流。</p>
         <RouterLink to="/services" class="home-action-secondary mt-4">
-          项目合作
+          合作
           <span class="i-ri-arrow-right-line" aria-hidden="true" />
         </RouterLink>
       </div>

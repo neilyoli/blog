@@ -44,21 +44,17 @@ const currentTopics = [
   <main class="not-prose home-page">
     <section class="home-hero" aria-labelledby="home-title">
       <div class="home-hero-copy">
-        <p class="home-greeting">
-          Hi, I'm <span>Neilyo</span><i>.</i>
-        </p>
-
-        <h1 id="home-title" class="home-title">
-          AI+数字化，<br>
-          <span>改变未来</span>
-        </h1>
-
         <div class="home-eyebrow">
           <span class="home-eyebrow-dot" />
           <span>企业数字化</span>
           <span class="home-eyebrow-divider">/</span>
           <span>AI 应用与工程实践</span>
         </div>
+
+        <h1 id="home-title" class="home-title">
+          AI+数字化，<br>
+          <span>改变未来</span>
+        </h1>
 
         <p class="home-intro">
           从业务现场出发，梳理流程中的问题，再用软件与 AI 把解决方案做成真正能用的工具。
@@ -292,37 +288,9 @@ const currentTopics = [
   font-style: normal;
 }
 
-.home-greeting {
-  margin: 0 0 12px;
-  color: var(--home-muted);
-  font-size: 22px;
-  font-weight: 550;
-  line-height: 1.3;
-  letter-spacing: -0.035em;
-}
-
-.home-greeting span {
-  color: var(--home-blue);
-  font-weight: 750;
-}
-
-.home-greeting i {
-  color: var(--home-ink);
-  font-style: normal;
-}
-
 .home-title {
-  margin: 0 0 16px;
-}
-
-.home-eyebrow {
-  margin-bottom: 16px;
-  color: var(--home-muted);
-  font-size: 11px;
-  letter-spacing: 0.06em;
-}
-
-.home-intro {
+  margin: 22px 0 24px;
+}.home-intro {
   max-width: 610px;
   font-size: 17px !important;
   line-height: 1.85 !important;

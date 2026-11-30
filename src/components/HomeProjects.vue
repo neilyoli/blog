@@ -15,10 +15,10 @@ const otherProjects = selectedProjects.filter(item => !item.featured)
 
     <div class="home-project-content">
       <p class="home-project-intro">
-        目前主要在做三个项目。MagicListing 和 Meeting Agent 提供真实的业务场景，AgentKit 则是我长期投入的技术探索主线。
+        目前主要在做三个项目：MagicListing 面向跨境电商 Listing 创作，Meeting Agent 处理会议纪要和后续任务，AgentKit 则是我在 Java 生态里做的 Agent 工程项目。
       </p>
       <p class="home-project-intro home-project-intro-muted">
-        在业务项目中遇到的问题，会成为新的研究起点；经过实践验证、具有通用价值的设计和能力，再逐步沉淀到 AgentKit。
+        业务项目里遇到的问题，我会带回 AgentKit 里继续研究；AgentKit 做出的能力，也会再拿到实际项目里试。
       </p>
 
       <article class="home-featured-project">
@@ -84,7 +84,7 @@ const otherProjects = selectedProjects.filter(item => !item.featured)
             </div>
 
             <div class="home-flow-connector">
-              <span>经验 · 问题 · 可复用能力</span>
+              <span>把业务问题带回工程里</span>
               <i />
             </div>
 

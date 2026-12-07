@@ -1,0 +1,22 @@
+sequenceDiagram
+  participant UI as Listing 页面
+  participant SS as SessionService
+  participant RS as RunService
+  participant CR as BusinessContextResolver
+  participant DB as MySQL
+  participant RT as AgentScope Runtime
+  participant T as Listing Tool
+
+  UI->>SS: 创建业务 Session（绑定 ListingDraft）
+  SS->>DB: 保存业务资源关联
+  DB-->>UI: 返回 Session ID
+  UI->>RS: 提交用户输入
+  RS->>CR: 根据 Session 解析业务上下文
+  CR->>DB: 检查权限、revision、资料版本
+  DB-->>CR: 返回本地业务数据
+  CR-->>RS: BusinessContextSnapshot
+  RS->>DB: 保存 Run 和上下文快照
+  RS-->>UI: 返回 Run ID
+  RS->>RT: AgentExecutionRequest + 快照
+  RT->>T: arguments + AgentToolExecutionContext
+  T->>DB: 经 ListingService 访问业务数据

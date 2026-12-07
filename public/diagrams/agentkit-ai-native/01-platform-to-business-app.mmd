@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph Current["当前：通用 Agent 平台（已交付）"]
+    A["React 工作台"] --> B["Agent Studio / Chat"]
+    B --> C["Session / Run"]
+    C --> D["AgentScope Runtime"]
+    D --> E["Tool Registry"]
+    D --> F["Skill Center"]
+    D --> G["MCP / Model"]
+    D --> H["消息与任务结果"]
+  end
+
+  subgraph Target["目标：AI 业务应用底座（待实施）"]
+    U["业务工作区"] --> P["Listing 业务页面"]
+    U <--> CP["共享 Copilot"]
+    CP --> S["Session / Run + 业务上下文"]
+    S --> R["AgentScope Runtime"]
+    R --> T["Listing Agent Tools"]
+    T --> BS["Listing Service"]
+    BS --> DB[("Listing 业务数据")]
+    R --> Shared["Skills / MCP / Models / HITL"]
+  end

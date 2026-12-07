@@ -1,0 +1,14 @@
+flowchart TB
+  subgraph Platform["AgentKit 平台层（共享）"]
+    A["Agent / Session / Run"]
+    B["AgentScope Runtime"]
+    C["Tool Registry"]
+    D["Skills / MCP / Models"]
+    E["Copilot / HITL / SSE"]
+  end
+  subgraph Business["第一方业务模块（独立）"]
+    L["Listing：商品 / 草稿 / 规则 / 页面 / Tools"]
+    M["Meeting：会议 / 任务 / 规则 / 页面 / Tools"]
+    N["Analytics：指标 / 查询 / 报告 / 页面 / Tools"]
+  end
+  Platform --> Business

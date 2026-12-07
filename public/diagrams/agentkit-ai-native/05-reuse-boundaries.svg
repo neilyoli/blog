@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title desc">
+<title id="title">新增业务能力的复用判断</title>
+<desc id="desc">从现有能力是否满足开始，依次选择直接复用、扩展、单独评审或新增。</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.title{font:700 28px 'Inter','Noto Sans SC',sans-serif;fill:#172b45}.sub{font:500 15px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.box{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}.blue{fill:#eaf1ff;stroke:#86a8ed;stroke-width:1.5}.green{fill:#e8f6f1;stroke:#7dbda3;stroke-width:1.5}.amber{fill:#fff4e5;stroke:#e4b66d;stroke-width:1.5}.red{fill:#fff0ef;stroke:#e7a09b;stroke-width:1.5}.text{font:600 17px 'Inter','Noto Sans SC',sans-serif;fill:#263b54}.small{font:500 14px 'Inter','Noto Sans SC',sans-serif;fill:#61738a}.line{stroke:#8293a8;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8293a8"/></marker>
+</defs>
+<rect width="1400" height="700" rx="22" class="bg"/>
+<text x="48" y="56" class="title">新增功能前，先判断应该复用、扩展还是新增</text>
+<text x="48" y="84" class="sub">不要从“新建一个类”开始；先找现有实现和它的真实边界</text>
+<rect x="490" y="120" width="420" height="64" rx="12" class="blue"/>
+<text x="700" y="159" text-anchor="middle" class="text">检索现有能力、调用链和运行条件</text>
+<path d="M700 184 V222" class="line"/>
+<rect x="490" y="224" width="420" height="64" rx="12" class="box"/>
+<text x="700" y="263" text-anchor="middle" class="text">现有能力是否满足当前需求？</text>
+<path d="M490 256 H270 V344" class="line"/>
+<text x="350" y="242" class="small">是</text>
+<rect x="90" y="344" width="360" height="86" rx="12" class="green"/>
+<text x="270" y="380" text-anchor="middle" class="text">直接复用</text>
+<text x="270" y="405" text-anchor="middle" class="small">例：复用现有 Session / Run / SSE</text>
+<path d="M910 256 H1130 V344" class="line"/>
+<text x="1040" y="242" class="small">否</text>
+<rect x="950" y="344" width="360" height="86" rx="12" class="box"/>
+<text x="1130" y="380" text-anchor="middle" class="text">现有能力能否兼容扩展？</text>
+<path d="M950 387 H820 V468" class="line"/>
+<text x="870" y="370" class="small">是</text>
+<rect x="640" y="468" width="360" height="86" rx="12" class="blue"/>
+<text x="820" y="504" text-anchor="middle" class="text">扩展现有实现</text>
+<text x="820" y="529" text-anchor="middle" class="small">例：给 AgentTool 增加可信执行上下文</text>
+<path d="M1130 430 V468" class="line"/>
+<text x="1150" y="453" class="small">否</text>
+<rect x="1020" y="468" width="290" height="86" rx="12" class="amber"/>
+<text x="1165" y="504" text-anchor="middle" class="text">先检查是否有旧实现缺陷</text>
+<text x="1165" y="529" text-anchor="middle" class="small">记录证据，单独评审和授权</text>
+<path d="M1165 554 V594 H820" class="line"/>
+<rect x="640" y="594" width="360" height="72" rx="12" class="red"/>
+<text x="820" y="624" text-anchor="middle" class="text">确认没有可复用能力后再新增</text>
+<text x="820" y="647" text-anchor="middle" class="small">说明新增原因和维护成本</text>
+</svg>

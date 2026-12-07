@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">Listing 业务工作区布局</title>
+<desc id="desc">左侧窄导航，中间业务内容区，右侧可收起的 Copilot 面板。</desc>
+<defs>
+<style>
+.bg{fill:#f4f6fa}.frame{fill:#fff;stroke:#d9e1ea;stroke-width:2}.nav{fill:#172b45}.navitem{fill:#29415f}.content{fill:#fbfcfe;stroke:#d8e1eb;stroke-width:1.5}.copilot{fill:#f8fbff;stroke:#b9cbea;stroke-width:1.5}.title{font:700 27px 'Inter','Noto Sans SC',sans-serif;fill:#172b45}.head{font:700 19px 'Inter','Noto Sans SC',sans-serif;fill:#20344d}.text{font:500 15px 'Inter','Noto Sans SC',sans-serif;fill:#33465f}.muted{font:500 13px 'Inter','Noto Sans SC',sans-serif;fill:#6b7c91}.white{fill:#fff;font:600 15px 'Inter','Noto Sans SC',sans-serif}.field{fill:#fff;stroke:#d5dee9;stroke-width:1.2}.chip{fill:#eaf1ff;stroke:#9ab5ef;stroke-width:1}.green{fill:#e8f6f1;stroke:#83c2a9;stroke-width:1.2}.line{stroke:#d9e1ea;stroke-width:1.2}
+</style>
+</defs>
+<rect width="1400" height="760" rx="24" class="bg"/>
+<text x="48" y="56" class="title">业务工作区：页面负责业务，Copilot 负责 AI 协作</text>
+<text x="48" y="84" class="muted">示意布局，不是最终 UI 稿；平台管理页面继续使用现有 AppShell</text>
+<rect x="38" y="112" width="1324" height="608" rx="18" class="frame"/>
+<rect x="38" y="112" width="1324" height="58" rx="18" fill="#fff"/>
+<path d="M38 170 H1362" class="line"/>
+<text x="72" y="148" class="head">AgentKit</text>
+<text x="1250" y="148" class="muted">用户 / 通知 / 设置</text>
+<rect x="38" y="170" width="78" height="550" rx="0" class="nav"/>
+<circle cx="77" cy="210" r="17" fill="#4f7fe4"/>
+<text x="77" y="216" text-anchor="middle" class="white">A</text>
+<rect x="51" y="250" width="52" height="48" rx="10" class="navitem"/>
+<text x="77" y="280" text-anchor="middle" class="white">⌂</text>
+<rect x="51" y="310" width="52" height="48" rx="10" fill="#3e66a9"/>
+<text x="77" y="340" text-anchor="middle" class="white">L</text>
+<rect x="51" y="370" width="52" height="48" rx="10" class="navitem"/>
+<text x="77" y="400" text-anchor="middle" class="white">M</text>
+<rect x="51" y="430" width="52" height="48" rx="10" class="navitem"/>
+<text x="77" y="460" text-anchor="middle" class="white">A</text>
+<text x="77" y="686" text-anchor="middle" class="white">⚙</text>
+
+<rect x="136" y="190" width="822" height="510" rx="14" class="content"/>
+<text x="166" y="230" class="head">Listing 创作</text>
+<text x="166" y="254" class="muted">选择商品、配置站点并编辑 Listing 内容</text>
+<rect x="166" y="278" width="360" height="76" rx="10" class="field"/>
+<text x="184" y="304" class="muted">当前商品</text>
+<text x="184" y="330" class="text">SKU-001 · Wireless Charging Stand</text>
+<rect x="542" y="278" width="386" height="76" rx="10" class="field"/>
+<text x="560" y="304" class="muted">目标平台 / 站点</text>
+<rect x="560" y="315" width="130" height="27" rx="13" class="chip"/>
+<text x="625" y="334" text-anchor="middle" class="muted">Amazon US</text>
+<rect x="166" y="372" width="762" height="282" rx="10" class="field"/>
+<text x="188" y="406" class="head">Listing 内容</text>
+<text x="188" y="442" class="muted">Title</text>
+<rect x="188" y="454" width="718" height="44" rx="7" fill="#f8fafc" stroke="#e1e7ef"/>
+<text x="204" y="481" class="text">Wireless Charging Stand with Adjustable Viewing Angle...</text>
+<text x="188" y="530" class="muted">Bullet Points</text>
+<rect x="188" y="542" width="718" height="34" rx="7" fill="#f8fafc" stroke="#e1e7ef"/>
+<text x="204" y="564" class="text">1. Fast wireless charging for compatible devices</text>
+<rect x="188" y="584" width="718" height="34" rx="7" fill="#f8fafc" stroke="#e1e7ef"/>
+<text x="204" y="606" class="text">2. Adjustable angle for desk and bedside use</text>
+<text x="188" y="642" class="muted">Description / Search Terms / 质量检查</text>
+
+<rect x="978" y="190" width="360" height="510" rx="14" class="copilot"/>
+<text x="1004" y="230" class="head">Copilot</text>
+<text x="1004" y="254" class="muted">当前对象：SKU-001 / Amazon US</text>
+<rect x="1002" y="282" width="306" height="84" rx="10" fill="#eaf1ff" stroke="#c0d2f4"/>
+<text x="1020" y="310" class="text">帮我突出快充功能，</text>
+<text x="1020" y="335" class="text">只修改第二条卖点。</text>
+<rect x="1020" y="390" width="288" height="116" rx="10" fill="#fff" stroke="#d9e1ea"/>
+<text x="1038" y="420" class="text">我会基于当前草稿生成</text>
+<text x="1038" y="445" class="text">第二条候选内容，不改</text>
+<text x="1038" y="470" class="text">其他字段。</text>
+<rect x="1020" y="526" width="288" height="64" rx="10" class="green"/>
+<text x="1038" y="553" class="text">候选结果已生成</text>
+<text x="1038" y="575" class="muted">查看差异后应用</text>
+<rect x="1002" y="622" width="306" height="48" rx="12" fill="#fff" stroke="#d9e1ea"/>
+<text x="1020" y="652" class="muted">输入指令...</text>
+</svg>

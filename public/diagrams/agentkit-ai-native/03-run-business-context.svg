@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+<title id="title">Run 业务上下文的受理与执行流程</title>
+<desc id="desc">Session 绑定业务对象，Run 受理时解析并保存业务上下文快照，Runtime 和 Tool 使用该快照。</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.title{font:700 28px 'Inter','Noto Sans SC',sans-serif;fill:#172b45}.sub{font:500 15px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.lane{fill:#fff;stroke:#d6dfeb;stroke-width:1.5}.head{font:700 16px 'Inter','Noto Sans SC',sans-serif;fill:#20344d}.step{fill:#eaf1ff;stroke:#87a8ed;stroke-width:1.4}.persist{fill:#e8f6f1;stroke:#7cbda3;stroke-width:1.4}.text{font:500 15px 'Inter','Noto Sans SC',sans-serif;fill:#33465f}.small{font:500 13px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.line{stroke:#8394a9;stroke-width:2.2;fill:none;marker-end:url(#arrow)}.dash{stroke:#a4b1c2;stroke-width:1.5;stroke-dasharray:6 6}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8394a9"/></marker>
+</defs>
+<rect width="1440" height="760" rx="22" class="bg"/>
+<text x="48" y="54" class="title">一次 Run 怎样固定它要操作的业务对象</text>
+<text x="48" y="82" class="sub">业务上下文在受理时解析并持久化；执行期间不跟着前端当前选中项变化</text>
+<rect x="34" y="120" width="204" height="52" rx="10" class="lane"/><text x="136" y="151" text-anchor="middle" class="head">Listing 页面</text><path d="M136 172 V700" class="dash"/><rect x="266" y="120" width="204" height="52" rx="10" class="lane"/><text x="368" y="151" text-anchor="middle" class="head">Session Service</text><path d="M368 172 V700" class="dash"/><rect x="498" y="120" width="204" height="52" rx="10" class="lane"/><text x="600" y="151" text-anchor="middle" class="head">Run Service</text><path d="M600 172 V700" class="dash"/><rect x="730" y="120" width="204" height="52" rx="10" class="lane"/><text x="832" y="151" text-anchor="middle" class="head">Context Resolver</text><path d="M832 172 V700" class="dash"/><rect x="962" y="120" width="204" height="52" rx="10" class="lane"/><text x="1064" y="151" text-anchor="middle" class="head">AgentScope Runtime</text><path d="M1064 172 V700" class="dash"/><rect x="1194" y="120" width="204" height="52" rx="10" class="lane"/><text x="1296" y="151" text-anchor="middle" class="head">Agent Tool</text><path d="M1296 172 V700" class="dash"/>
+<rect x="52" y="208" width="168" height="64" rx="10" class="step"/>
+<text x="136" y="235" text-anchor="middle" class="text">创建业务 Session</text>
+<text x="136" y="256" text-anchor="middle" class="small">绑定 ListingDraft</text>
+<path d="M220 240 H340" class="line"/>
+<rect x="268" y="294" width="168" height="62" rx="10" class="step"/>
+<text x="352" y="320" text-anchor="middle" class="text">保存资源关联</text>
+<text x="352" y="341" text-anchor="middle" class="small">模块 / 类型 / ID</text>
+<path d="M220 324 H268" class="line"/>
+<rect x="500" y="386" width="168" height="62" rx="10" class="step"/>
+<text x="584" y="412" text-anchor="middle" class="text">提交用户输入</text>
+<text x="584" y="433" text-anchor="middle" class="small">沿用现有 Run API</text>
+<path d="M436 417 H500" class="line"/>
+<rect x="732" y="474" width="168" height="74" rx="10" class="step"/>
+<text x="816" y="501" text-anchor="middle" class="text">检查权限和 revision</text>
+<text x="816" y="524" text-anchor="middle" class="small">只查本地数据</text>
+<path d="M668 510 H732" class="line"/>
+<rect x="732" y="578" width="168" height="72" rx="10" class="persist"/>
+<text x="816" y="606" text-anchor="middle" class="text">生成并保存快照</text>
+<text x="816" y="629" text-anchor="middle" class="small">BusinessContextSnapshot</text>
+<path d="M816 548 V578" class="line"/>
+<path d="M900 614 H964" class="line"/>
+<rect x="964" y="578" width="168" height="72" rx="10" class="persist"/>
+<text x="1048" y="606" text-anchor="middle" class="text">执行请求携带快照</text>
+<text x="1048" y="629" text-anchor="middle" class="small">不重新解析当前页面</text>
+<path d="M1132 614 H1196" class="line"/>
+<rect x="1196" y="578" width="168" height="72" rx="10" class="step"/>
+<text x="1280" y="606" text-anchor="middle" class="text">Tool 执行上下文</text>
+<text x="1280" y="629" text-anchor="middle" class="small">Owner / Run / Resource</text>
+<text x="48" y="716" class="small">事务边界：受理阶段不调用 LLM、MCP 或外部 HTTP；快照持久化后再交给后台执行器。</text>
+</svg>

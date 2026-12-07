@@ -302,7 +302,7 @@ Listing 先把自己的业务做完整。平台只补齐它和 AI 执行之间�
 
 系列文章：
 - [从 Agent 平台到 AI 应用底座：AgentKit 为什么需要业务工作区](/posts/2026-12-07-01-agentkit-platform-to-ai-app-base)
-- [让 Agent 安全地操作业务数据：从 Session、Run 到业务上下文](/posts/2026-12-07-agent-business-context-and-data-safety)
+- [让 Agent 安全地操作业务数据：从 Session、Run 到业务上下文](/posts/2026-12-07-02-agent-business-context-and-data-safety)
 
 ---
 

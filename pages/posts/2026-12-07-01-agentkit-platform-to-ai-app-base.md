@@ -207,7 +207,7 @@ AgentKit 负责运行 Agent，Listing 负责保存业务结果。
 
 系列文章：
 - [让 Agent 安全地操作业务数据：从 Session、Run 到业务上下文](/posts/2026-12-07-02-agent-business-context-and-data-safety)
-- [开发可复用的 AI Native 业务模块：从 Listing 开始，别急着造平台](/posts/2026-12-07-building-reusable-ai-native-modules)
+- [开发可复用的 AI Native 业务模块：从 Listing 开始，别急着造平台](/posts/2026-12-07-03-building-reusable-ai-native-modules)
 
 ---
 

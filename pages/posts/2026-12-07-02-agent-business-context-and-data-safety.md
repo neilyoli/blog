@@ -348,7 +348,7 @@ AgentKit 这次的目标设计没有另建 Runtime，也没有把业务数据放
 
 系列文章：
 - [从 Agent 平台到 AI 应用底座：AgentKit 为什么需要业务工作区](/posts/2026-12-07-agentkit-platform-to-ai-app-base)
-- [开发可复用的 AI Native 业务模块：从 Listing 开始，别急着造平台](/posts/2026-12-07-building-reusable-ai-native-modules)
+- [开发可复用的 AI Native 业务模块：从 Listing 开始，别急着造平台](/posts/2026-12-07-03-building-reusable-ai-native-modules)
 
 ---
 

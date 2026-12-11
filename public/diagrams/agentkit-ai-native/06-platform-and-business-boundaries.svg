@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+<title id="title">平台公共能力与业务模块边界</title>
+<desc id="desc">平台层复用 Agent、Runtime、Session、Run、Skills、MCP 和 Copilot；业务模块独立拥有页面、数据和业务规则。</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.title{font:700 28px 'Inter','Noto Sans SC',sans-serif;fill:#172b45}.sub{font:500 15px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.panel{fill:#fff;stroke:#d9e1ea;stroke-width:2}.head{font:700 20px 'Inter','Noto Sans SC',sans-serif;fill:#20344d}.text{font:600 16px 'Inter','Noto Sans SC',sans-serif;fill:#33465f}.small{font:500 13px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.blue{fill:#eaf1ff;stroke:#8aa9ec;stroke-width:1.3}.green{fill:#e8f6f1;stroke:#7dbda3;stroke-width:1.3}.amber{fill:#fff4e5;stroke:#e5b76e;stroke-width:1.3}.line{stroke:#8293a8;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8293a8"/></marker>
+</defs>
+<rect width="1400" height="720" rx="22" class="bg"/>
+<text x="48" y="56" class="title">平台抽象共性，业务模块保留自己的模型和规则</text>
+<text x="48" y="84" class="sub">共享的是 AI 执行和协作机制，不是所有业务的页面和数据结构</text>
+<rect x="70" y="126" width="1260" height="250" rx="18" class="panel"/>
+<text x="104" y="164" class="head">AgentKit 平台层 · 统一维护</text>
+<rect x="106" y="194" width="210" height="74" rx="12" class="blue"/>
+<text x="211" y="224" text-anchor="middle" class="text">Agent / Session</text>
+<text x="211" y="248" text-anchor="middle" class="small">配置、对话和版本</text>
+<rect x="340" y="194" width="210" height="74" rx="12" class="blue"/>
+<text x="445" y="224" text-anchor="middle" class="text">Run / Runtime</text>
+<text x="445" y="248" text-anchor="middle" class="small">执行、取消和恢复</text>
+<rect x="574" y="194" width="210" height="74" rx="12" class="blue"/>
+<text x="679" y="224" text-anchor="middle" class="text">Tool Registry</text>
+<text x="679" y="248" text-anchor="middle" class="small">显式注册和执行上下文</text>
+<rect x="808" y="194" width="210" height="74" rx="12" class="green"/>
+<text x="913" y="224" text-anchor="middle" class="text">Skills / MCP</text>
+<text x="913" y="248" text-anchor="middle" class="small">专业知识和外部连接</text>
+<rect x="1042" y="194" width="250" height="74" rx="12" class="green"/>
+<text x="1167" y="224" text-anchor="middle" class="text">Copilot / HITL / SSE</text>
+<text x="1167" y="248" text-anchor="middle" class="small">交互和执行反馈</text>
+<text x="700" y="332" text-anchor="middle" class="small">公共层不保存 Amazon 标题、会议任务或客服工单等业务字段</text>
+<path d="M700 376 V420" class="line"/>
+<rect x="70" y="424" width="1260" height="232" rx="18" class="panel"/>
+<text x="104" y="462" class="head">第一方业务模块 · 各自开发</text>
+<rect x="106" y="492" width="360" height="126" rx="12" class="amber"/>
+<text x="286" y="525" text-anchor="middle" class="text">Listing</text>
+<text x="286" y="552" text-anchor="middle" class="small">商品 / SKU / 草稿 / SEO / 质量规则</text>
+<text x="286" y="580" text-anchor="middle" class="small">页面 / Service / Validator / Tools</text>
+<rect x="520" y="492" width="360" height="126" rx="12" class="amber"/>
+<text x="700" y="525" text-anchor="middle" class="text">Meeting</text>
+<text x="700" y="552" text-anchor="middle" class="small">会议 / 任务 / 负责人 / 验收标准</text>
+<text x="700" y="580" text-anchor="middle" class="small">页面 / Service / Validator / Tools</text>
+<rect x="934" y="492" width="360" height="126" rx="12" class="amber"/>
+<text x="1114" y="525" text-anchor="middle" class="text">Analytics</text>
+<text x="1114" y="552" text-anchor="middle" class="small">指标 / 查询 / 报告 / 数据口径</text>
+<text x="1114" y="580" text-anchor="middle" class="small">页面 / Service / Validator / Tools</text>
+</svg>

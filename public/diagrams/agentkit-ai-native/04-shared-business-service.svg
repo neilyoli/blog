@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title desc">
+<title id="title">人工操作与 AI 操作共用业务 Service</title>
+<desc id="desc">前端 API 和 Agent Tool 两条路径汇合到同一个业务 Service、Validator 和 DAO。</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.panel{fill:#fff;stroke:#d9e1ea;stroke-width:2}.title{font:700 28px 'Inter','Noto Sans SC',sans-serif;fill:#172b45}.head{font:700 18px 'Inter','Noto Sans SC',sans-serif;fill:#20344d}.text{font:500 16px 'Inter','Noto Sans SC',sans-serif;fill:#33465f}.small{font:500 13px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.blue{fill:#eaf1ff;stroke:#88a9ef;stroke-width:1.5}.green{fill:#e8f6f1;stroke:#7ebda4;stroke-width:1.5}.amber{fill:#fff4e5;stroke:#e5b76f;stroke-width:1.5}.line{stroke:#8092a8;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8092a8"/></marker>
+</defs>
+<rect width="1400" height="700" rx="22" class="bg"/>
+<text x="48" y="56" class="title">人工操作和 AI 操作，最后都要经过同一套业务规则</text>
+<rect x="60" y="120" width="1280" height="510" rx="18" class="panel"/>
+<rect x="100" y="170" width="270" height="82" rx="12" class="blue"/>
+<text x="235" y="203" text-anchor="middle" class="head">人工操作</text>
+<text x="235" y="229" text-anchor="middle" class="small">Listing UI → Controller</text>
+<rect x="100" y="390" width="270" height="82" rx="12" class="green"/>
+<text x="235" y="423" text-anchor="middle" class="head">AI 操作</text>
+<text x="235" y="449" text-anchor="middle" class="small">Runtime → Tool Registry → Tool</text>
+<path d="M370 211 H540 V320 H600" class="line"/>
+<path d="M370 431 H540 V350 H600" class="line"/>
+<rect x="600" y="282" width="250" height="108" rx="14" class="amber"/>
+<text x="725" y="322" text-anchor="middle" class="head">ListingService</text>
+<text x="725" y="350" text-anchor="middle" class="small">统一业务入口</text>
+<text x="725" y="372" text-anchor="middle" class="small">身份 / 状态 / revision</text>
+<path d="M850 336 H940" class="line"/>
+<rect x="940" y="282" width="170" height="108" rx="14" class="blue"/>
+<text x="1025" y="322" text-anchor="middle" class="head">Validator</text>
+<text x="1025" y="350" text-anchor="middle" class="small">必填 / 长度</text>
+<text x="1025" y="372" text-anchor="middle" class="small">业务规则</text>
+<path d="M1110 336 H1180" class="line"/>
+<rect x="1180" y="282" width="130" height="108" rx="14" class="green"/>
+<text x="1245" y="322" text-anchor="middle" class="head">DAO</text>
+<text x="1245" y="350" text-anchor="middle" class="small">MySQL</text>
+<text x="1245" y="372" text-anchor="middle" class="small">业务数据</text>
+<text x="725" y="510" text-anchor="middle" class="small">不要让 Agent Tool 直接访问 DAO，也不要在 Tool 里复制一套业务校验</text>
+<rect x="480" y="542" width="490" height="52" rx="10" fill="#eef2f7"/>
+<text x="725" y="574" text-anchor="middle" class="text">同一套 Service、权限规则和数据一致性约束</text>
+</svg>

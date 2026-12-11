@@ -1,0 +1,8 @@
+flowchart LR
+  NAV["窄导航"] --> PAGE["业务内容区<br/>商品 / 站点 / 编辑器 / 质量检查"]
+  PAGE <--> COPILOT["共享 Copilot<br/>对话 / 进度 / INPUT HITL"]
+  COPILOT --> SESSION["Session / Run"]
+  SESSION --> RUNTIME["AgentScope Runtime"]
+  RUNTIME --> TOOLS["业务 Tools"]
+  TOOLS --> SERVICE["业务 Service"]
+  SERVICE --> DATA[("业务数据")]

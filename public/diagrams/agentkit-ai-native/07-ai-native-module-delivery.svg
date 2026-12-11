@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+<title id="title">AI Native 业务模块开发顺序</title>
+<desc id="desc">先定义业务和手动流程，再盘点平台能力、完成业务页面，之后接入 Copilot 和 Tools，最后做稳定性验证。</desc>
+<defs>
+<style>
+.bg{fill:#f5f7fb}.title{font:700 28px 'Inter','Noto Sans SC',sans-serif;fill:#172b45}.sub{font:500 15px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.box{fill:#fff;stroke:#d8e1ea;stroke-width:1.5}.blue{fill:#eaf1ff;stroke:#8ba9ed;stroke-width:1.5}.green{fill:#e8f6f1;stroke:#7dbda3;stroke-width:1.5}.amber{fill:#fff4e5;stroke:#e5b76e;stroke-width:1.5}.text{font:600 16px 'Inter','Noto Sans SC',sans-serif;fill:#33465f}.small{font:500 13px 'Inter','Noto Sans SC',sans-serif;fill:#64748b}.line{stroke:#8293a8;stroke-width:2.3;fill:none;marker-end:url(#arrow)}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8293a8"/></marker>
+</defs>
+<rect width="1440" height="520" rx="22" class="bg"/>
+<text x="48" y="56" class="title">开发顺序：先把业务做通，再让 AI 参与</text>
+<text x="48" y="84" class="sub">每一步都有独立交付结果；不把通用框架建设变成业务开发的前置条件</text>
+<rect x="44" y="170" width="184" height="132" rx="14" class="box"/>
+<text x="136" y="208" text-anchor="middle" class="text">1. 明确业务</text>
+<text x="136" y="238" text-anchor="middle" class="small">对象、状态、</text>
+<text x="136" y="260" text-anchor="middle" class="small">手动操作路径</text>
+<path d="M228 236 H264" class="line"/>
+<rect x="266" y="170" width="184" height="132" rx="14" class="box"/>
+<text x="358" y="208" text-anchor="middle" class="text">2. 盘点能力</text>
+<text x="358" y="238" text-anchor="middle" class="small">查 Service、组件、</text>
+<text x="358" y="260" text-anchor="middle" class="small">权限和运行条件</text>
+<path d="M450 236 H486" class="line"/>
+<rect x="488" y="170" width="184" height="132" rx="14" class="blue"/>
+<text x="580" y="208" text-anchor="middle" class="text">3. 业务页面</text>
+<text x="580" y="238" text-anchor="middle" class="small">数据模型、Service、</text>
+<text x="580" y="260" text-anchor="middle" class="small">页面和确定性规则</text>
+<path d="M672 236 H708" class="line"/>
+<rect x="710" y="170" width="184" height="132" rx="14" class="green"/>
+<text x="802" y="208" text-anchor="middle" class="text">4. 接入 Copilot</text>
+<text x="802" y="238" text-anchor="middle" class="small">Agent、Session、</text>
+<text x="802" y="260" text-anchor="middle" class="small">业务上下文</text>
+<path d="M894 236 H930" class="line"/>
+<rect x="932" y="170" width="184" height="132" rx="14" class="green"/>
+<text x="1024" y="208" text-anchor="middle" class="text">5. 业务 Tools</text>
+<text x="1024" y="238" text-anchor="middle" class="small">Skills、Tool、</text>
+<text x="1024" y="260" text-anchor="middle" class="small">MCP 和 HITL</text>
+<path d="M1116 236 H1152" class="line"/>
+<rect x="1154" y="170" width="242" height="132" rx="14" class="amber"/>
+<text x="1275" y="208" text-anchor="middle" class="text">6. 完整验收</text>
+<text x="1275" y="238" text-anchor="middle" class="small">权限、并发、幂等、</text>
+<text x="1275" y="260" text-anchor="middle" class="small">恢复和故障场景</text>
+<rect x="266" y="360" width="850" height="74" rx="12" fill="#e8eef6"/>
+<text x="691" y="390" text-anchor="middle" class="text">第二个真实业务模块接入</text>
+<text x="691" y="414" text-anchor="middle" class="small">验证共性是否成立，再决定哪些代码值得抽到平台层</text>
+<path d="M1275 302 V396 H1116" class="line"/>
+</svg>

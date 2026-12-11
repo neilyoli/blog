@@ -1,0 +1,9 @@
+flowchart LR
+  UI["Listing UI"] --> API["Listing Controller"]
+  API --> SERVICE["ListingService"]
+  RUNTIME["AgentScope Runtime"] --> REGISTRY["AgentToolRegistry"]
+  REGISTRY --> TOOL["Listing Agent Tool"]
+  TOOL --> SERVICE
+  SERVICE --> VALIDATOR["Validator"]
+  VALIDATOR --> DAO["DAO"]
+  DAO --> DB[("MySQL")]

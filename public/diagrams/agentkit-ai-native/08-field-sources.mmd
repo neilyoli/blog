@@ -1,0 +1,13 @@
+flowchart TB
+  M["周一的草稿 · 98 cm 宽书柜，每层承重 30 kg"]
+  T["周二的建议 · 100 cm 宽书柜，整柜承重 30 kg"]
+  subgraph D["当前草稿"]
+    DESCRIPTION["描述待复核 · 每层承重 30 kg"]
+    TITLE["标题已更新 · 100 cm 宽书柜"]
+  end
+  M -->|保留原描述| DESCRIPTION
+  T -->|采纳新标题| TITLE
+  classDef old fill:#fff1db,stroke:#aa6328,color:#8e470e
+  classDef fresh fill:#def5ed,stroke:#15806a,color:#076653
+  class DESCRIPTION old
+  class TITLE fresh

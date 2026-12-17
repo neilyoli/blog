@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="490" viewBox="0 0 760 490" role="img" aria-labelledby="title desc">
+  <title id="title">同一张虚构卡片，三次离线复核</title>
+  <desc id="desc">三组都命中一人。预览和复核都用 A，登记一次尝试。预览记为 R7，复核只收到 A，跳过一人。统一使用 R7 的对照组再次登记一次尝试。实验没有发送消息。</desc>
+  <style>
+    text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #263436; font-size: 22px }
+    .title { font-weight: 700; font-size: 28px }
+    .hint { fill: #526366; font-size: 20px }
+    .label { font-weight: 600 }
+    .key { font-family: "SFMono-Regular", Consolas, "DejaVu Sans Mono", monospace; font-size: 25px; font-weight: 700 }
+    .pass { fill: #096551; font-weight: 700 }
+    .warn { fill: #994016; font-weight: 700 }
+    .line { fill: none; stroke: #819793; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+  </style>
+  <rect width="760" height="490" rx="20" fill="#f4f6f5"/>
+  <rect x="28" y="29" width="6" height="32" rx="3" fill="#16715f"/>
+  <text class="title" x="49" y="55">同一张卡片，三次预览都命中 1 人</text>
+  <g text-anchor="middle" class="head">
+    <text x="118" y="111" class="hint">离线实验</text>
+    <text x="286" y="111" class="hint">预览记录</text>
+    <text x="475" y="111" class="hint">复核输入</text>
+    <text x="647" y="111" class="hint">复核结果</text>
+  </g>
+  <rect x="22" y="131" width="716" height="84" rx="12" fill="#fff" stroke="#d5e0dc"/>
+  <rect x="22" y="227" width="716" height="84" rx="12" fill="#fff4e9" stroke="#e9b991"/>
+  <rect x="22" y="323" width="716" height="84" rx="12" fill="#fff" stroke="#d5e0dc"/>
+  <g text-anchor="middle">
+    <text class="label" x="118" y="181">模块测试</text>
+    <text class="label" x="118" y="277">直接拼接</text>
+    <text class="label" x="118" y="373">统一编号</text>
+    <g fill="#e4f1ed">
+      <rect x="242" y="149" width="88" height="48" rx="9"/>
+      <rect x="431" y="149" width="88" height="48" rx="9"/>
+      <rect x="242" y="341" width="88" height="48" rx="9"/>
+      <rect x="431" y="341" width="88" height="48" rx="9"/>
+    </g>
+    <g fill="#ffe2c7">
+      <rect x="242" y="245" width="88" height="48" rx="9"/>
+      <rect x="431" y="245" width="88" height="48" rx="9"/>
+    </g>
+    <text class="key pass" x="286" y="182">A</text>
+    <text class="key pass" x="475" y="182">A</text>
+    <text class="key warn" x="286" y="278">R7</text>
+    <text class="key warn" x="475" y="278">A</text>
+    <text class="key pass" x="286" y="374">R7</text>
+    <text class="key pass" x="475" y="374">R7</text>
+    <g class="line">
+      <path d="M349 173H412m-8-7 8 7-8 7M349 365H412m-8-7 8 7-8 7"/>
+      <path d="M349 269H364M397 269H412" stroke="#b75a2a"/>
+      <path d="m373 261 16 16m0-16-16 16" stroke="#b75a2a" stroke-width="3"/>
+    </g>
+    <text class="pass" x="647" y="181">登记 1 次尝试</text>
+    <text class="warn" x="647" y="277">跳过 1 人</text>
+    <text class="pass" x="647" y="373">登记 1 次尝试</text>
+  </g>
+  <text class="hint" x="33" y="456">A 代表卡片标识，R7 代表本轮临时编号。三组均未发送消息。</text>
+</svg>
